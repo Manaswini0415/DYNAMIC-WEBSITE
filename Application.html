@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Welcome - MRECW</title>
+  <style>
+    body {
+      padding: 20px;
+      background-color: #1de4ef;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    #startPage, #formPage {
+      text-align: center;
+    }
+
+    input, select, textarea {
+      padding: 8px;
+      margin: 5px;
+      width: 60%;
+      border-radius: 5px;
+      border: 1px solid #e81313;
+    }
+
+    #submitBtn {
+      background-color: #5a2ff5;
+      color: white;
+      border: none;
+      
+    }
+
+    #submitBtn:hover {
+      background-color: #eb12d9;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Welcome Page -->
+  <div id="startPage">
+    <h1>WELCOME TO MALLA REDDY ENGINEERING COLLEGE FOR WOMEN</h1>
+    <button onclick="showForm()">Click here to Apply</button>
+  </div>
+
+  <!-- Form Page -->
+  <div id="formPage" class="hidden">
+    <h2>Please Enter the Below Details</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Applicant Name" required><br>
+      <input type="text" placeholder="Father Name" required><br>
+      <input type="email" placeholder="Email" required><br>
+      <input type="tel" placeholder="Phone Number" required><br>
+      <input type="date" placeholder="Date of Birth" required><br>
+      <input type="text" placeholder="School Name" required><br>
+      <input type="text" placeholder="School Grade (e.g., 9.5 GPA)" required><br>
+      <input type="text" placeholder="Intermediate College Name" required><br>
+      <input type="text" placeholder="Intermediate Marks (%)" required><br>
+
+      <label>Course Selection:</label><br>
+      <select required>
+        <option value="">--Select Course--</option>
+        <option>CSE</option>
+        <option>AIML</option>
+        <option>IT</option>
+        <option>DS</option>
+        <option>ECE</option>
+        <option>EEE</option>
+      </select><br>
+
+      <label>Date of Joining:</label><br>
+      <input type="date" required><br>
+
+      <label>Upload Passport Size Photo:</label><br>
+      <input type="file" accept="image/*" required><br>
+
+      <label>Upload Certificates:</label><br>
+      <input type="file" multiple required><br><br>
+
+      <label for="remarks">Remarks:</label><br>
+      <textarea id="remarks" rows="4" cols="50" placeholder="Any additional info..."></textarea><br>
+
+      <button type="submit" id="submitBtn">Submit</button>
+    </form>
+  </div>
+
+  <script>
+    function showForm() {
+      document.getElementById('startPage').style.display = 'none';
+      document.getElementById('formPage').style.display = 'block';
+    }
+
+    function submitForm(event) {
+      event.preventDefault();
+      alert("Thank you for submitting! 🎉\THANK YOU!");
+    }
+  </script>
+
+</body>
+</html>
